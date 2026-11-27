@@ -1,6 +1,6 @@
 <img src="docs/banner.png" alt="PatchCord QC" width="100%">
 
-**▶ Live demo: [mohamedbenhmida-patchcord.web.app](https://mohamedbenhmida-patchcord.web.app)**
+**Live demo: [mohamedbenhmida-patchcord.web.app](https://mohamedbenhmida-patchcord.web.app)**
 
 > The web demo shows the interface only: predictions need the Raspberry Pi and the MQTT broker.
 
